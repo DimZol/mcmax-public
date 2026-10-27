@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Reference projects (external repositories cloned locally, e.g. ref/MiEx for some tests)
+/ref/
+/refs/
+
+# Test artefacts
+tests/_out_*.obj
+tests/_out_*.png
+
+# Built extension / cache
+/dist/
+*.zip
+mcmax/**/cache/
+
+# Blender
+*.blend1
+*.blend2
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/

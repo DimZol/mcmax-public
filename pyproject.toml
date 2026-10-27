@@ -1,0 +1,13 @@
+[tool.pytest.ini_options]
+# Tests live outside the mcmax package (otherwise pytest would import mcmax/__init__.py -> bpy).
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 110
+target-version = "py313"   # Blender 5.2 runs Python 3.13
+extend-exclude = ["ref", "refs", "dist"]
+
+[tool.ruff.lint]
+# Errors only (pyflakes + syntax): unused/undefined names and the like. Style is not enforced.
+select = ["F", "E9"]

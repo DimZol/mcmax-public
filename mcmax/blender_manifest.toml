@@ -1,0 +1,29 @@
+schema_version = "1.0.0"
+
+id = "mcmax"
+version = "0.1.0-alpha.1"
+name = "McMax"
+tagline = "Minecraft blocks, items, entities and mobs from packs and mods"
+maintainer = "DimZol"
+type = "add-on"
+
+# Developed and tested on Blender 5.2 LTS.
+blender_version_min = "5.2.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+copyright = ["2026 DimZol"]
+
+tags = ["Import-Export", "3D View", "Material", "Rigging"]
+
+# Network access is used only when Blender's "Allow Online Access" is on.
+[permissions]
+network = "Modrinth search and downloads, vanilla mob model dataset"
+files = "Read Minecraft, packs and mods; keep a download cache"
+
+[build]
+paths_exclude_pattern = [
+  "__pycache__/",
+  "/.git/",
+  "*.zip",
+  "cache/",
+]
