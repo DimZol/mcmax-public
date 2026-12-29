@@ -47,7 +47,7 @@ TEMPLATE_URLS = (
     "https://ewanhowell.com/assets/json/cem_template_models.json",
     "https://raw.githubusercontent.com/ewanhowell5195/ewanhowell/main/public/assets/json/"
     "cem_template_models.json",
-    "https://cdn.jsdelivr.net/gh/ewanhowell5195/ewanhowell/public/assets/json/cem_template_models.json",
+    "https://esm.sh/gh/ewanhowell5195/ewanhowell/public/assets/json/cem_template_models.json",
 )
 
 # The dataset groups entities under named categories; "Unsupported" holds ids with no working
